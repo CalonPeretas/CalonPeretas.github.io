@@ -90,7 +90,7 @@
 
         /* Hero Section */
         .hero {
-            height: 100vh;
+            min-height: 100vh;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             display: flex;
             align-items: center;
@@ -99,6 +99,7 @@
             color: white;
             position: relative;
             overflow: hidden;
+            padding: 6rem 2rem 3rem;
         }
 
         .hero::before {
@@ -178,11 +179,9 @@
 
         /* Section Styles */
         section {
-            padding: 5rem 0;
+            padding: 5rem 2rem;
             max-width: 1200px;
             margin: 0 auto;
-            padding-left: 2rem;
-            padding-right: 2rem;
         }
 
         .section-title {
@@ -265,9 +264,12 @@
         /* Skills Section */
         .skills {
             background: #f8f9fa;
+            max-width: 100%;
         }
 
         .skills-grid {
+            max-width: 1200px;
+            margin: 0 auto;
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 2rem;
@@ -303,8 +305,9 @@
         /* Projects Section */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 2rem;
+            align-items: stretch;
         }
 
         .project-card {
@@ -313,6 +316,8 @@
             overflow: hidden;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
             transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
         }
 
         .project-card:hover {
@@ -332,6 +337,9 @@
 
         .project-content {
             padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
         }
 
         .project-title {
@@ -343,6 +351,7 @@
         .project-description {
             color: #666;
             margin-bottom: 1.5rem;
+            flex: 1;
         }
 
         .project-tech {
@@ -383,6 +392,7 @@
         /* Contact Section */
         .contact {
             background: #f8f9fa;
+            max-width: 100%;
         }
 
         .contact-content {
@@ -463,6 +473,7 @@
             justify-content: center;
             color: white;
             text-decoration: none;
+            font-size: 1.4rem;
             transition: all 0.3s ease;
         }
 
@@ -510,40 +521,6 @@
             opacity: 1;
             transform: translateY(0);
         }
-
-        footer {
-    background: #333;
-    color: white;
-    text-align: center;
-    padding: 2rem 0;
-}
-
-.social-links {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    margin-bottom: 1rem;
-}
-
-.social-link {
-    width: 50px;
-    height: 50px;
-    background: #555;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    text-decoration: none;
-    font-size: 1.4rem;
-    transition: all 0.3s ease;
-}
-
-.social-link:hover {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    transform: translateY(-5px);
-}
-
     </style>
 </head>
 <body>
@@ -658,9 +635,9 @@
 
             <div class="project-card">
                 <div class="project-image">📊</div>
-                    <div class="project-content">
-                        <h3 class="project-title">UI/UX Aplikasi Asesmen Occupationality Inventory</h3>
-                        <p class="project-description">Desain tampilan Website Asesmen OPI yang Responsive</p>
+                <div class="project-content">
+                    <h3 class="project-title">UI/UX Aplikasi Asesmen Occupationality Inventory</h3>
+                    <p class="project-description">Desain tampilan Website Asesmen OPI yang Responsive</p>
                     <div class="project-tech">
                         <span class="tech-tag">Figma</span>
                     </div>
@@ -673,41 +650,42 @@
 
             <div class="project-card">
                 <div class="project-image">📊</div>
-                    <div class="project-content">
-                        <h3 class="project-title">UI/UX Aplikasi Asesmen Self Potensial Inventory (SPI)</h3>
-                        <p class="project-description">Desain tampilan Website Asesmen SPI yang Responsive</p>
+                <div class="project-content">
+                    <h3 class="project-title">UI/UX Aplikasi Asesmen Self Potensial Inventory (SPI)</h3>
+                    <p class="project-description">Desain tampilan Website Asesmen SPI yang Responsive</p>
                     <div class="project-tech">
-                        <span class="tech-tag">Demo</span>
+                        <span class="tech-tag">Figma</span>
                     </div>
                     <div class="project-links">
                         <a href="https://www.figma.com/design/zi7rYDj2OFIUhMBnV0byjk/Prototype-Asessment?m=auto&t=iBgMjim2NmHLeAC2-6" class="project-link" target="_blank">Figma</a>
                     </div>
                 </div>
             </div>
-                                        
+
             <div class="project-card">
                 <div class="project-image">📊</div>
                 <div class="project-content">
                     <h3 class="project-title">Sistem Generator Surat Otomatis</h3>
                     <p class="project-description">Membuat Sistem Generator Surat Otomatis pada PT Divindo Aragorn Indonesia</p>
-                <div class="project-tech">
-                    <span class="tech-tag">Laravel</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://absendirektoratpptka.com/" class="project-link">Demo</a>
+                    <div class="project-tech">
+                        <span class="tech-tag">Laravel</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://absendirektoratpptka.com/" class="project-link" target="_blank">Demo</a>
+                    </div>
                 </div>
             </div>
 
             <div class="project-card">
                 <div class="project-image">📊</div>
-                    <div class="project-content">
-                        <h3 class="project-title">SICAPER</h3>
-                        <p class="project-description">Membuat Sistem Catatan Perjalanan dan Pelaporan untuk Direktorat Pengendalian dan Penggunaan Tenaga Kerja Asing Kementerian Ketenagakerjaan</p>
+                <div class="project-content">
+                    <h3 class="project-title">SICAPER</h3>
+                    <p class="project-description">Membuat Sistem Catatan Perjalanan dan Pelaporan untuk Direktorat Pengendalian dan Penggunaan Tenaga Kerja Asing Kementerian Ketenagakerjaan</p>
                     <div class="project-tech">
                         <span class="tech-tag">Laravel</span>
-                    </div>  
+                    </div>
                     <div class="project-links">
-                        <a href="https://sicaper.kemnaker.go.id/" class="project-link">Demo</a>
+                        <a href="https://sicaper.kemnaker.go.id/" class="project-link" target="_blank">Demo</a>
                     </div>
                 </div>
             </div>
@@ -716,47 +694,45 @@
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
-    <h2 class="section-title fade-in">Hubungi Saya</h2>
-    <div class="contact-content fade-in">
-      <p>Tertarik untuk berkolaborasi? Mari kita diskusikan proyek Anda!</p>
-      <form class="contact-form" id="contact-form">
-        <div class="form-group">
-          <label for="name">Nama</label>
-          <input type="text" id="name" name="from_name" required />
+        <h2 class="section-title fade-in">Hubungi Saya</h2>
+        <div class="contact-content fade-in">
+            <p>Tertarik untuk berkolaborasi? Mari kita diskusikan proyek Anda!</p>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama</label>
+                    <input type="text" id="name" name="from_name" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="from_email" required />
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subjek</label>
+                    <input type="text" id="subject" name="subject" required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Kirim Pesan</button>
+            </form>
         </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="from_email" required />
-        </div>
-        <div class="form-group">
-          <label for="subject">Subjek</label>
-          <input type="text" id="subject" name="subject" required />
-        </div>
-        <div class="form-group">
-          <label for="message">Pesan</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="submit-button">Kirim Pesan</button>
-      </form>
-    </div>
-  </section>
+    </section>
 
     <!-- Footer -->
-    <!-- Tambahkan ini di <head> untuk Font Awesome (jika belum ada) -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<!-- Footer -->
-<footer class="fade-in">
-    <div class="social-links">
-      <a href="https://www.instagram.com/bungreyes_?igsh=MWR3YWdmZWZtaXc0dw" class="social-link instagram" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://wa.me/6282176772714" class="social-link whatsapp" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-      <a href="https://github.com/CalonPeretas" class="social-link github" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-    </div>
-    <p>&copy; 2025 Alan Rama Zufri. Seluruh hak cipta dilindungi.</p>
-  </footer>
-    
+    <footer class="fade-in">
+        <div class="social-links">
+            <a href="https://www.instagram.com/bungreyes_?igsh=MWR3YWdmZWZtaXc0dw" class="social-link instagram" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/6282176772714" class="social-link whatsapp" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://github.com/CalonPeretas" class="social-link github" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <p>&copy; 2025 Alan Rama Zufri. Seluruh hak cipta dilindungi.</p>
+    </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
     <script>
         emailjs.init("OiaoGHSf3BHK1cYvC");
+
         // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
@@ -807,7 +783,7 @@
                 reader.onload = function(e) {
                     const profilePhoto = document.getElementById('profile-photo');
                     const emojiBackup = document.getElementById('emoji-backup');
-                    
+
                     profilePhoto.src = e.target.result;
                     profilePhoto.style.display = 'block';
                     emojiBackup.style.display = 'none';
@@ -816,40 +792,7 @@
             }
         });
 
-        // Form submission
-        document.querySelector('.contact-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Get form data
-            const formData = new FormData(this);
-            const name = formData.get('name');
-            const email = formData.get('email');
-            const subject = formData.get('subject');
-            const message = formData.get('message');
-            
-            // Simple validation
-            if (name && email && subject && message) {
-                alert('Terima kasih! Pesan Anda telah dikirim. Saya akan segera menghubungi Anda kembali.');
-                this.reset();
-            } else {
-                alert('Mohon lengkapi semua field yang diperlukan.');
-            }
-        });
-
-        // Add typing effect to hero title
-        function typeWriter(text, element, speed = 100) {
-            let i = 0;
-            element.innerHTML = '';
-            function type() {
-                if (i < text.length) {
-                    element.innerHTML += text.charAt(i);
-                    i++;
-                    setTimeout(type, speed);
-                }
-            }
-            type();
-        }
-        // Kirim form kontak pakai EmailJS
+        // Kirim form kontak pakai EmailJS (satu listener saja)
         document.querySelector('.contact-form').addEventListener('submit', function(e) {
             e.preventDefault();
             emailjs.sendForm('service_3yjwcug', 'template_kfepyda', this)
@@ -862,7 +805,20 @@
                 });
         });
 
-        // Initialize typing effect after page load
+        // Typing effect to hero title
+        function typeWriter(text, element, speed = 100) {
+            let i = 0;
+            element.innerHTML = '';
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
         window.addEventListener('load', () => {
             setTimeout(() => {
                 const heroTitle = document.querySelector('.hero h1');
